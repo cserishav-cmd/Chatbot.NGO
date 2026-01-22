@@ -1,0 +1,12 @@
+flask
+python-dotenv
+langchain
+langchain-google-genai
+langchain-community
+langchain-core
+faiss-cpu
+pypdf
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+beautifulsoup4
